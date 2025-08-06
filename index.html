@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airdrop Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body<body<body>
+  <div class="container">
+    <h1>Airdrop Tracker</h1>
+
+    <!-- Form Input -->
+    <form id="airdropForm">
+      <!-- (input fields sama seperti sebelumnya) -->
+    </form>
+
+    <!-- 📈 Grafik -->
+    <h2>Grafik Reward vs Cost</h2>
+    <canvas id="airdropChart" height="100"></canvas>
+
+    <!-- 📊 Tabel Dashboard Bulanan -->
+    <h2>Rekap Bulanan</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Bulan</th>
+          <th>Reward ($)</th>
+          <th>Cost ($)</th>
+          <th>Net Income ($)</th>
+        </tr>
+      </thead>
+      <tbody id="monthlySummary"></tbody>
+    </table>
+
+    <!-- 🧾 Statistik Tahunan -->
+    <h2>Statistik Tahunan</h2>
+    <div id="yearlyStats"></div>
+
+    <!-- 🔍 List Airdrop -->
+    <h2>Data Airdrop</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Kategori</th>
+          <th>Tanggal</th>
+          <th>Status</th>
+          <th>Wallet</th>
+          <th>Source</th>
+          <th>Reward</th>
+          <th>Cost</th>
+          <th>Net</th>
+          <th>Note</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="airdropList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+  <div class="container">
+    <h1>Airdrop Tracker</h1>
+
+    <!-- Form Input -->
+    <form id="airdropForm">
+      <!-- (input fields sama seperti sebelumnya) -->
+    </form>
+
+    <!-- 📈 Grafik -->
+    <h2>Grafik Reward vs Cost</h2>
+    <canvas id="airdropChart" height="100"></canvas>
+
+    <!-- 📊 Tabel Dashboard Bulanan -->
+    <h2>Rekap Bulanan</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Bulan</th>
+          <th>Reward ($)</th>
+          <th>Cost ($)</th>
+          <th>Net Income ($)</th>
+        </tr>
+      </thead>
+      <tbody id="monthlySummary"></tbody>
+    </table>
+
+    <!-- 🧾 Statistik Tahunan -->
+    <h2>Statistik Tahunan</h2>
+    <div id="yearlyStats"></div>
+
+    <!-- 🔍 List Airdrop -->
+    <h2>Data Airdrop</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Kategori</th>
+          <th>Tanggal</th>
+          <th>Status</th>
+          <th>Wallet</th>
+          <th>Source</th>
+          <th>Reward</th>
+          <th>Cost</th>
+          <th>Net</th>
+          <th>Note</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="airdropList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+  <div class="container">
+    <h1>Airdrop Tracker</h1>
+    
+    <form id="airdropForm">
+      <input type="text" id="project" placeholder="Project" required />
+      <input type="text" id="category" placeholder="Kategori" required />
+      <input type="date" id="date" required />
+      <input type="text" id="status" placeholder="Status" required />
+      <input type="text" id="wallet" placeholder="Wallet" />
+      <input type="text" id="source" placeholder="Source / Link" />
+      <input type="number" id="reward" placeholder="Reward ($)" />
+      <input type="number" id="cost" placeholder="Cost ($)" />
+      <input type="text" id="note" placeholder="Note" />
+      <button type="submit">Tambah</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Kategori</th>
+          <th>Tanggal</th>
+          <th>Status</th>
+          <th>Wallet</th>
+          <th>Source</th>
+          <th>Reward</th>
+          <th>Cost</th>
+          <th>Net</th>
+          <th>Note</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="airdropList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
